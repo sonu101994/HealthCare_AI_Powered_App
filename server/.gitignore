@@ -1,0 +1,20 @@
+## This file is used to specify files and directories that should be ignored by version control systems like Git.
+
+
+# dependencies
+node_modules
+
+# environment variables
+.env
+
+# build files
+dist
+build
+.next
+
+# logs
+logs
+*.log
+
+# OS files
+.DS_Store
