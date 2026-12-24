@@ -1,10 +1,36 @@
 {
+  "name": "healthcare-app-backend",
+  "version": "1.0.0",
+  "description": "AI-Powered Healthcare Web Application Backend",
+  "main": "src/server.js",
+  "types": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
   "dependencies": {
-    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.4.0",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
     "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "fs": "^0.0.1-security",
+    "helmet": "^9.0.0",
+    "http-errors": "^2.0.1",
     "jsonwebtoken": "^9.0.3",
-    "nodemailer": "^10.6.8"
+    "mongoose": "^9.13.6",
+    "morgan": "^1.12.1",
+    "nodemailer": "^10.6.8",
+    "openai": "^7.80.0",
+    "path": "^0.12.7",
+    "razorpay": "^2.9.8",
+    "uuid": "^14.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
