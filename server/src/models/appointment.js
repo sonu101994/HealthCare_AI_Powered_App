@@ -23,7 +23,7 @@ const appointmentSchema = new mongoose.Schema(
         appointmentTime: {
             type: String,
             required: [true, 'Please specify appointment time'],
-            match: [/^([01]?[0-9]|2[0-3]):[0-5][0-9]$/, 'Invalid time format'],
+            match: [/^([01][0-9]|2[0-3]):[0-5][0-9]$/, 'Invalid time format'],
         },
         duration: {
             type: Number,
